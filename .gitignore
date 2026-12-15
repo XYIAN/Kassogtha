@@ -1,1 +1,13 @@
+# Build output
 target/
+
+# Gradle (this is a Maven project)
+.gradle/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# Editor backups
+*~
